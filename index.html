@@ -1,3 +1,125 @@
-<h1>Apprendre</h1>
-<a href="digrammes/">Les digrammes</a>
-<a href="math/">Les mathématiques</a>
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Apprendre</title>
+  <style>
+    :root {
+      font-family: Arial, Helvetica, sans-serif;
+      color: #203a43;
+      background: #f4f5ee;
+      --ink: #203a43;
+      --teal: #17675e;
+      --muted: #607279;
+      --line: #dce4df;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: grid;
+      place-items: center;
+      padding: 20px;
+    }
+    main {
+      width: min(100%, 820px);
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: clamp(24px, 5vw, 42px);
+      box-shadow: 0 7px 30px #263b3510;
+      text-align: center;
+    }
+    h1 {
+      font-size: clamp(1.9rem, 4vw, 2.65rem);
+      letter-spacing: -.04em;
+      margin: 0 0 12px;
+    }
+    .intro {
+      color: var(--muted);
+      margin: 0 0 28px;
+      font-size: 1.08rem;
+      line-height: 1.5;
+    }
+    .activities {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+      gap: 12px;
+    }
+    .activities li { display: flex; }
+    .activity {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 24px 16px;
+      min-height: 172px;
+      border: 2px solid var(--line);
+      border-radius: 18px;
+      background: #fafbf8;
+      color: var(--ink);
+      text-decoration: none;
+      touch-action: manipulation;
+    }
+    .activity:hover, .activity:active {
+      border-color: var(--teal);
+      background: #e7efea;
+    }
+    .activity:focus-visible {
+      outline: 3px solid #e0a62a;
+      outline-offset: 4px;
+    }
+    .symbol {
+      display: grid;
+      place-items: center;
+      min-width: 64px;
+      height: 58px;
+      padding: 0 12px;
+      border-radius: 12px;
+      background: #dfece4;
+      color: var(--teal);
+      font-size: 1.8rem;
+      font-weight: 700;
+      letter-spacing: -.05em;
+    }
+    .activity-title {
+      font-size: 1.2rem;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+    .arrow { color: var(--teal); margin-left: .3em; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Apprendre</h1>
+    <p class="intro">Choisis une activité.</p>
+
+    <nav aria-label="Activités pédagogiques">
+      <ul class="activities">
+        <li>
+          <a class="activity" href="./digrammes/">
+            <span class="symbol" aria-hidden="true">Aa</span>
+            <span class="activity-title">Je lis les digrammes <span class="arrow" aria-hidden="true">→</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="activity" href="./math/">
+            <span class="symbol" aria-hidden="true">123</span>
+            <span class="activity-title">Mathématiques <span class="arrow" aria-hidden="true">→</span></span>
+          </a>
+        </li>
+        <!-- Pour ajouter une activité, dupliquer un bloc <li> et adapter son lien. -->
+      </ul>
+    </nav>
+  </main>
+</body>
+</html>
