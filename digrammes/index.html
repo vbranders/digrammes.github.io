@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Je lis les digrammes</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="mots.js"></script>
+<script defer src="app.js"></script>
+<style>
+    .choices {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .gallery-link {
+        margin-top: 16px;
+        text-decoration: none;
+    }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M20 12c-5-5-11-6-15-4v23c5-2 10-1 15 3 5-4 10-5 15-3V8c-4-2-10-1-15 4Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M20 12v22" stroke="currentColor" stroke-width="2.5"/></svg></span><span>Je lis</span></div>
+  <div class="top-actions"><button id="settingsButton" class="quiet" type="button" hidden>Réglages</button><button id="fullscreen" class="quiet" type="button" aria-label="Activer le plein écran"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg><span id="fullscreenLabel">Plein écran</span></button></div>
+</header>
+<main>
+<section id="setup" class="setup panel" aria-labelledby="setupTitle">
+  <p class="eyebrow">Préparation de l'exercice</p>
+  <h1 id="setupTitle">Quels sons travailler ?</h1>
+  <p class="intro">Choisissez un ou plusieurs digrammes.</p>
+  <fieldset class="choices"><legend class="sr-only">Digrammes à travailler</legend>
+  </fieldset>
+  <div class="options"><label><input id="lowercase" type="checkbox" checked> Minuscules</label><label><input id="highlight" type="checkbox" checked> Colorer les digrammes</label><label><input id="shuffle" type="checkbox" checked> Mélanger les mots</label></div>
+  <p class="count" id="wordCount" aria-live="polite"></p>
+  <button id="start" class="primary start" type="button">Commencer <span aria-hidden="true">→</span></button>
+  <p class="hint">L'image reste cachée jusqu'à la vérification. Aucun son, lien externe ou accès à Internet n'est nécessaire.</p>
+  <button id="galleryButton" class="quiet gallery-link" type="button">
+    Voir tous les mots et illustrations
+</button>
+</section>
+<section id="exercise" class="exercise" hidden aria-label="Exercice de lecture">
+  <div class="progress-row"><span id="sessionSounds" class="session-sounds"></span><span id="counter" class="counter"></span></div>
+  <div class="progress-track" role="progressbar" id="progress" aria-label="Position dans la série" aria-valuemin="1" aria-valuemax="1" aria-valuenow="1"><div id="progressFill"></div></div>
+  <div id="card" class="reading-card panel" tabindex="-1">
+    <p id="instruction" class="instruction">Lis le mot.</p>
+    <div id="word" class="word" aria-live="polite" aria-atomic="true"></div>
+    <div id="answer" class="answer" hidden><img id="picture" alt="" draggable="false"><p id="imageError" hidden>Image indisponible.</p></div>
+  </div>
+  <div class="controls" aria-label="Commandes de lecture">
+    <button id="previous" class="nav" type="button" aria-label="Mot précédent"><span class="arrow" aria-hidden="true">←</span><span>Précédent</span></button>
+    <button id="reveal" class="primary reveal" type="button"><span id="revealLabel">Vérifier</span><kbd id="spaceHint">Espace</kbd></button>
+    <button id="next" class="primary reveal" type="button" aria-label="Mot suivant" hidden><span>Suivant</span><kbd aria-hidden="true">Espace</kbd></button>
+    <button id="reread" class="nav" type="button" hidden><span class="arrow" aria-hidden="true">↻</span><span>Relire</span></button>
+  </div>
+  <p id="keyboardHint" class="keyboard-hint">Appuie sur Espace pour voir l'image.</p>
+</section>
+<section id="finish" class="finish panel" hidden aria-labelledby="finishTitle">
+  <div class="finish-mark" aria-hidden="true">✓</div><h1 id="finishTitle">Série terminée !</h1><p id="finishText"></p><button id="restart" class="primary start" type="button">Recommencer la série</button><button id="lastWord" class="nav" type="button">← Dernier mot</button><button id="changeSounds" class="quiet" type="button">Changer les sons</button>
+</section>
+</main>
+<dialog id="parentDialog" class="parent-dialog" aria-labelledby="parentTitle">
+  <form id="parentForm">
+    <h2 id="parentTitle">Accès parental</h2>
+    <p id="parentReason">Saisissez le code parental.</p>
+    <label for="parentPin">Code parental</label>
+    <input id="parentPin" type="password" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" autocomplete="off" required aria-describedby="pinError">
+    <p id="pinError" role="alert" hidden>Code incorrect.</p>
+    <div class="parent-actions"><button id="cancelPin" class="nav" type="button">Annuler</button><button class="primary" type="submit">Valider</button></div>
+  </form>
+</dialog>
+<dialog id="resumeDialog" class="parent-dialog" aria-labelledby="resumeTitle">
+  <h2 id="resumeTitle">Reprendre la lecture</h2>
+  <p>Le plein écran a été interrompu.</p>
+  <button id="resumeFull" class="primary" type="button">Reprendre le plein écran</button>
+  <button id="allowWindow" class="quiet" type="button">Continuer sans plein écran (parent)</button>
+  <p id="resumeError" role="alert" hidden>Le navigateur ne permet pas de réactiver le plein écran. Un parent peut autoriser la lecture en mode fenêtre.</p>
+</dialog>
+</body>
+</html>

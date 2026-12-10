@@ -1,0 +1,17 @@
+JE CALCULE — Les petits nombres
+
+POUR JOUER
+1. Décompressez l'archive entière.
+2. Ouvrez index.html dans un navigateur moderne.
+3. Entrez le code parent 1234, puis choisissez une activité.
+4. Commencez par 6 exercices. L’exemple guidé est facultatif.
+5. Le passage suivant est automatique après 3 secondes ou au clic selon le réglage.
+
+Le site fonctionne sans compte, sans serveur applicatif et sans installation.
+Le son utilise la voix française locale de l'appareil ou les MP3 fournis.
+Si la lecture audio est bloquée, appuyez sur le haut-parleur.
+
+POUR METTRE EN LIGNE
+Déposez TOUS les fichiers et le dossier audio/ sur votre hébergeur statique.
+Ouvrez index.html. Aucun npm, aucune compilation, aucun service tiers.
+Voir README.md pour le guide pédagogique et les détails techniques.

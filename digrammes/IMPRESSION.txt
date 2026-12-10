@@ -1,0 +1,23 @@
+VERSION PAPIER
+
+Une seule installation des dépendances Python :
+  python3 -m pip install reportlab svglib Pillow
+
+Si Python refuse l’installation globale (notamment Homebrew), utilisez :
+  python3 -m venv .venv
+  .venv/bin/python -m pip install reportlab svglib Pillow
+  .venv/bin/python actualiser.py
+N’incluez pas .venv dans le dossier publié sur Netlify.
+
+Ensuite : python3 actualiser.py (ou .venv/bin/python actualiser.py).
+Le script actualise le jeu, la galerie et les PDF du dossier pdf/.
+--verifier : contrôle seul ; --sans-pdf : génère le jeu et la galerie sans liens PDF.
+
+A4 : portrait, taille réelle, recto ou recto-verso bord long.
+Livret : A4 paysage, recto-verso, bord court, taille réelle, 1 page par face,
+pas de mode livret supplémentaire et pas de suppression des pages blanches.
+Empilez les feuilles dans leur ordre, pliez-les ensemble au milieu.
+Les mots mixtes figurent dans chaque livret concerné, comme dans la galerie.
+Le PDF tous-a4.pdf ne les répète pas.
+
+Publiez le dossier pdf/ avec le reste du site. Les PDF sont des fichiers statiques.

@@ -1,0 +1,9 @@
+JE LIS LES DIGRAMMES — Crédits des illustrations
+
+Une partie des illustrations provient de Twemoji (Twitter, Inc. et autres
+contributeurs), sous licence Creative Commons Attribution 4.0.
+Source : https://github.com/twitter/twemoji
+Licence : https://creativecommons.org/licenses/by/4.0/
+Les dessins ont été convertis en SVG à partir des glyphes de Twemoji Mozilla
+et recadrés. Le reste est constitué de dessins vectoriels originaux simplifiés.
+Conservez ces crédits lors du partage et de la publication du jeu.

@@ -1,0 +1,44 @@
+[
+  {
+    "son": "ou",
+    "exemple": "loup",
+    "couleur": "#9CC45C",
+    "old_couleur": "#a14422"
+  },
+  {
+    "son": "on",
+    "exemple": "ballon",
+    "couleur": "#9CC45C",
+    "old_couleur": "#245f99"
+  },
+  {
+    "son": "ch",
+    "exemple": "chat",
+    "couleur": "#9CC45C",
+    "old_couleur": "#7752a0"
+  },
+  {
+    "son": "an",
+    "exemple": "panda",
+    "couleur": "#9CC45C",
+    "old_couleur": "#26744a"
+  },
+  {
+    "son": "in",
+    "exemple": "lapin",
+    "couleur": "#9CC45C",
+    "old_couleur": "#98601a"
+  },
+  {
+    "son": "oi",
+    "exemple": "poire",
+    "couleur": "#9CC45C",
+    "old_couleur": "#9c3c69"
+  },
+  {
+    "son": "ai",
+    "exemple": "caisse",
+    "couleur": "#9CC45C",
+    "old_couleur": "#236b70"
+  }
+]

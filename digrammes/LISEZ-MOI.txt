@@ -1,0 +1,23 @@
+JE LIS LES DIGRAMMES — V3.1
+
+POUR JOUER (1 MINUTE)
+1. Décompressez tout le ZIP.
+2. Ouvrez index.html avec votre navigateur.
+3. Choisissez les sons, cliquez sur Commencer, puis Plein écran.
+4. Espace = vérifier ; Espace à nouveau = mot suivant.
+
+Code parental : 1234 (réglages et sortie du plein écran depuis le jeu).
+Le navigateur et le système peuvent toujours quitter le plein écran.
+Aucun compte ou Internet nécessaire pour jouer en local.
+
+POUR MODIFIER OU PARTAGER
+Ouvrez README.md (avec un éditeur de texte ou un lecteur Markdown).
+Il contient le guide détaillé : ajout de mots et de digrammes,
+vérification automatique, images, publication, dépannage.
+
+Pour mettre à jour : modifiez les TXT et ajoutez les images,
+puis exécutez python actualiser.py (Python 3 nécessaire).
+Ouvrez controle-images.html pour vérifier les illustrations.
+Ne modifiez pas mots.js directement.
+
+Voir CREDITS.txt pour les licences des illustrations.
